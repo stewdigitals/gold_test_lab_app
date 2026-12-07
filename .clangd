@@ -1,0 +1,17 @@
+CompileFlags:
+  Add:
+    - -std=c++17
+    - -DWIN32
+    - -D_WINDOWS
+    - -DUNICODE
+    - -D_UNICODE
+    - -DNOMINMAX
+    - -Iwindows
+    - -Iwindows/runner
+    - -Iwindows/flutter
+    - -Iwindows/flutter/ephemeral
+    - -Iwindows/flutter/ephemeral/cpp_client_wrapper/include
+    - -Ig:/DEVELOPER/RITESH/test_lab_sass/windows/flutter/ephemeral/cpp_client_wrapper/include
+    - -IG:/DEVELOPER/RITESH/test_lab_sass/windows/flutter/ephemeral/cpp_client_wrapper/include
+    - -Ig:/DEVELOPER/RITESH/test_lab_sass/windows/flutter/ephemeral
+    - -IG:/DEVELOPER/RITESH/test_lab_sass/windows/flutter/ephemeral
