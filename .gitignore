@@ -12,3 +12,8 @@ analyze_out.txt
 compile_commands.json
 windows/flutter/ephemeral/
 windows/flutter/ephemeral/
+ios/Flutter/ephemeral/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Runner/GeneratedPluginRegistrant.*
+macos/Flutter/ephemeral/
