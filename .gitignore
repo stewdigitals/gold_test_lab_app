@@ -10,8 +10,5 @@ test_out.txt
 test_err.txt
 analyze_out.txt
 compile_commands.json
-.gemini/
-.agent/
-.agents/
 windows/flutter/ephemeral/
 windows/flutter/ephemeral/
